@@ -2,6 +2,16 @@ const GITHUB_BASE = "https://github.com/singhkrish2607-sudo/";
 
 export const projects = [
   {
+    title: "Enterprise SQL Data Warehouse",
+    tag: "PostgreSQL · ETL · Star Schema",
+    img: "./img/project-dwh.png",
+    accent: "--color-cyan",
+    rotate: "-rotate-1",
+    url: GITHUB_BASE + "SQL-data-warehouse-project",
+    description:
+      "An end-to-end modern Data Warehouse and BI engineering solution built on PostgreSQL using Medallion Architecture (Bronze, Silver, Gold). Features raw ERP & CRM ingestion, automated ETL stored procedures, data quality testing, and an analytics-ready Star Schema dimensional model."
+  },
+  {
     title: "Bank Management System",
     tag: "Python · MySQL",
     img: "/img/project-1.png",
@@ -146,7 +156,7 @@ export const skills = [
 export const aboutStats = [
   { value: "2+", label: "Years in SQL" },
   { value: "60-70", label: "Learners mentored" },
-  { value: "6", label: "GitHub projects" }
+  { value: "7", label: "GitHub projects" }
 ];
 
 export const aboutExtendedParagraphs = [
