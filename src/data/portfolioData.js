@@ -75,9 +75,9 @@ export const projects = [
 
 export const experience = [
   {
-    role: "SQL Developer and Trainer",
-    company: "Cupule Technologies Pvt. Ltd.",
-    period: "Sep 2024 – Present",
+    role: "SQL Developer & Trainer",
+    company: "Cupule Technologies Pvt. Ltd. (Cupule Education)",
+    period: "Feb 2026 – Present | Gwalior, Madhya Pradesh, India",
     accent: "--color-violet",
     rotate: "-rotate-1",
     points: [
@@ -91,13 +91,15 @@ export const experience = [
     ]
   },
   {
-    role: "Data Analyst Intern (6 months)",
-    company: "Cupule Technologies Pvt. Ltd.",
-    period: "Mar 2024 – Sep 2024",
+    role: "Data Analyst Intern",
+    company: "Cupule Technologies Pvt. Ltd. (Cupule Education)",
+    period: "Apr 2025 – Jan 2026 | Gwalior, Madhya Pradesh, India",
     accent: "--color-coral",
     rotate: "rotate-1",
     points: [
-      "Analyzed business data with SQL and Python to produce reports, insights and visualizations that supported data-driven decisions."
+      "Analyzed business datasets using SQL and Python to clean raw records, run exploratory data analysis (EDA), and surface operational trends.",
+      "Built visual reports and charts to communicate findings clearly and support data-driven business decisions.",
+      "Documented recurring SQL queries and preprocessing steps to streamline routine analysis tasks."
     ]
   }
 ];
@@ -107,6 +109,15 @@ export const education = {
   institution: "Bundelkhand University",
   year: "2024"
 };
+
+export const certifications = [
+  {
+    title: "SQL (Intermediate)",
+    issuer: "HackerRank",
+    date: "December 2026",
+    credentialId: "9CC393D4FC1A"
+  }
+];
 
 export const skills = [
   {
@@ -150,11 +161,35 @@ export const skills = [
     iconName: "Bot",
     accent: "--color-coral",
     tilt: "-rotate-3"
+  },
+  {
+    name: "ETL & Data Warehousing (Star Schema)",
+    iconName: "Layers",
+    accent: "--color-cyan",
+    tilt: "rotate-2"
+  },
+  {
+    name: "Stored Procedures & Schema Design",
+    iconName: "FileCode2",
+    accent: "--color-gold",
+    tilt: "-rotate-2"
+  },
+  {
+    name: "Exploratory Data Analysis (EDA)",
+    iconName: "Search",
+    accent: "--color-accent",
+    tilt: "rotate-3"
+  },
+  {
+    name: "Git & GitHub",
+    iconName: "GitBranch",
+    accent: "--color-violet",
+    tilt: "-rotate-2"
   }
 ];
 
 export const aboutStats = [
-  { value: "2+", label: "Years in SQL" },
+  { value: "1.5+", label: "Years in SQL & Data Analytics" },
   { value: "60-70", label: "Learners mentored" },
   { value: "7", label: "GitHub projects" }
 ];
@@ -162,5 +197,5 @@ export const aboutStats = [
 export const aboutExtendedParagraphs = [
   "At Cupule Technologies I write complex SQL to extract, transform and report on booking, payment, revenue and cancellation data, and I audit schemas against requirement documents (SRS).",
   "I designed a normalized PostgreSQL schema for an intercity bus booking platform (SETURA), with ER diagrams, constraints, sample data and full design documentation.",
-  "Before that I spent six months as a Data Analyst Intern, turning business data into reports and visualizations. I hold a B.Sc. in Mathematics from Bundelkhand University (2024) and speak Hindi and English."
+  "Previously spent 10 months as a Data Analyst Intern, turning business data into reports and visualizations. I hold a B.Sc. in Mathematics from Bundelkhand University (2024) and speak Hindi and English."
 ];

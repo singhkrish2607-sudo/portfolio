@@ -5,7 +5,11 @@ import {
   CodeXml,
   ChartColumn,
   ShieldCheck,
-  Bot
+  Bot,
+  Layers,
+  FileCode2,
+  Search,
+  GitBranch
 } from "lucide-react";
 import { skills } from "../data/portfolioData";
 import {
@@ -22,7 +26,11 @@ const iconMap = {
   CodeXml,
   ChartColumn,
   ShieldCheck,
-  Bot
+  Bot,
+  Layers,
+  FileCode2,
+  Search,
+  GitBranch
 };
 
 export function Skills() {

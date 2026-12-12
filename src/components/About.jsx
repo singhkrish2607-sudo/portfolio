@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ChevronDown, Linkedin, Github } from "lucide-react";
+import { ChevronDown, Linkedin, Github, MapPin } from "lucide-react";
 import {
   aboutStats,
   aboutExtendedParagraphs
@@ -59,7 +59,12 @@ export function About() {
           </h2>
 
           <p className="mt-5 max-w-lg text-(--color-ink)/80">
-            I’m a SQL Developer and Data Analyst with 2+ years of hands-on experience in MySQL and PostgreSQL — multi-table joins, CTEs, window functions, schema design and reporting queries. I also train learners in SQL and build AI agent projects in Python.
+            I’m a SQL Developer and Data Analyst with 1.5+ years of hands-on experience in MySQL and PostgreSQL — multi-table joins, CTEs, window functions, schema design and reporting queries. I also train learners in SQL and build AI agent projects in Python.
+          </p>
+
+          <p className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-(--color-ink)/70">
+            <MapPin size={16} className="text-(--color-coral) shrink-0" />
+            <span>Gwalior, Madhya Pradesh, India</span>
           </p>
 
           {/* Expandable Accordion Drawer */}

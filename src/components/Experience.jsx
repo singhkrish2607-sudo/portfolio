@@ -1,6 +1,6 @@
 import React from "react";
-import { Briefcase, GraduationCap } from "lucide-react";
-import { experience, education } from "../data/portfolioData";
+import { Briefcase, GraduationCap, Award } from "lucide-react";
+import { experience, education, certifications } from "../data/portfolioData";
 import {
   DotMatrix,
   SparkleStar,
@@ -53,7 +53,7 @@ export function Experience() {
                 </div>
 
                 <span
-                  className="rounded-full px-3 py-1 text-xs font-bold text-(--color-canvas)"
+                  className="rounded-2xl sm:rounded-full px-3 py-1 text-xs font-bold text-(--color-canvas)"
                   style={{ backgroundColor: `var(${item.accent})` }}
                 >
                   {item.period}
@@ -73,7 +73,7 @@ export function Experience() {
 
           {/* Education Card */}
           <div className="flex items-center gap-4 rounded-2xl border-2 border-dashed border-(--color-ink)/15 px-6 py-4">
-            <GraduationCap className="text-(--color-cyan)" size={24} />
+            <GraduationCap className="text-(--color-cyan) shrink-0" size={24} />
             <p className="text-sm md:text-base">
               <span className="font-display font-extrabold">
                 {education.degree}
@@ -81,6 +81,40 @@ export function Experience() {
               , {education.institution}, {education.year}
             </p>
           </div>
+
+          {/* Certifications Card */}
+          {certifications.map((cert) => (
+            <div
+              key={cert.credentialId}
+              className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-dashed border-(--color-ink)/15 bg-(--color-canvas-raised)/40 px-6 py-4"
+            >
+              <div className="flex items-start sm:items-center gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-(--color-gold)/15 text-(--color-gold)">
+                  <Award size={20} />
+                </span>
+                <div>
+                  <p className="font-display text-xs font-extrabold uppercase tracking-widest text-(--color-accent)">
+                    Certifications
+                  </p>
+                  <p className="mt-0.5 text-sm md:text-base">
+                    <span className="font-display font-extrabold">
+                      {cert.title}
+                    </span>{" "}
+                    — {cert.issuer}
+                  </p>
+                  <p className="text-xs text-(--color-ink)/60">
+                    Credential ID:{" "}
+                    <span className="font-mono text-(--color-ink)/80">
+                      {cert.credentialId}
+                    </span>
+                  </p>
+                </div>
+              </div>
+              <span className="rounded-full bg-(--color-gold) px-3 py-1 text-xs font-bold text-(--color-canvas)">
+                {cert.date}
+              </span>
+            </div>
+          ))}
         </div>
       </div>
     </section>
